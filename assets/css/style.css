@@ -1,0 +1,48 @@
+
+.mainNavbar.navbar-default .navbar-nav>li>a {
+    color: #000;
+}
+
+.mainNavbar .navbar-brand>img {
+    height: 30px;
+}
+
+.mainNavbar .navbar-brand {
+    padding: 10px 15px;
+}
+
+.mainNavbar .form-control {
+    border: 1px solid #fff;
+    }
+
+.mainNavbar.navbar-default .navbar-collapse{
+    border-color: #fff;
+}
+
+.mainNavbar.navbar-default .navbar-nav>.active>a, .mainNavbar.navbar-default .navbar-nav>.active>a:focus, .mainNavbar.navbar-default .navbar-nav>.active>a:hover ,.mainNavbar.navbar-default .navbar-nav>.active>a:active{
+    color: #000;
+    background-color: royalblue;
+}
+
+.mainNavbar.navbar-default .navbar-toggle .icon-bar {
+    background-color: #000;
+	
+}
+.mainNavbar.navbar-default .navbar-toggle {
+    border-color: #fff;
+}
+.mainNavbar.navbar-default .navbar-toggle:focus, .navbar-default .navbar-toggle:hover {
+    background-color: #fff;
+}
+
+.box{
+	height:110px;
+	width:110px;
+	margin:20px;
+	
+}
+
+.box img{
+	height:100%;
+	object-fit:cover;
+}
